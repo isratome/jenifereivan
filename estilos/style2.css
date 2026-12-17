@@ -1,0 +1,278 @@
+/* ==============================
+   CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body 
+{
+    font-family: "Cormorant Garamond", Georgia, serif;
+    background-image: url("../imagenes/fondoportada_azul_celeste.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}
+
+
+/* ==============================
+   PORTADA
+================================= */
+
+.portada {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+body
+{
+    background-color: #ffffff;
+}
+
+/* ==============================
+   TARJETA CENTRAL
+================================= */
+
+.tarjeta {
+    width: 600px;
+    max-width: 100%;
+
+    min-height: 380px;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-radius: 4px;
+
+    padding: 35px 40px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.18);
+
+    position: relative;
+}
+
+
+/* ==============================
+   CORAZÓN
+================================= */
+
+.corazon {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+
+    background: #3a74aa;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #ffffff;
+
+    font-size: 28px;
+
+    margin-bottom: 35px;
+
+    box-shadow:
+        0 8px 18px rgba(0, 0, 0, 0.20);
+}
+
+
+/* ==============================
+   NOMBRES
+================================= */
+
+.nombres {
+    color: rgb(202, 178, 41);
+    font-size: 50px;
+    font-style: italic;
+    line-height: 0.95;
+    margin-bottom: 25px;
+    width: 70%;
+}
+
+.nombres span {
+    display: block;
+
+    font-size: 22px;
+
+    margin: 8px 0;
+
+    font-style: normal;
+}
+
+
+/* ==============================
+   SEPARADOR
+================================= */
+
+.separador {
+    width: 115px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    margin-bottom: 25px;
+}
+
+.separador span {
+    height: 1px;
+
+    width: 42px;
+
+    background: #c5b99b;
+}
+
+.separador b {
+    color: #c5b99b;
+
+    font-size: 10px;
+
+    font-weight: normal;
+}
+
+
+/* ==============================
+   TEXTO DE INVITACIÓN
+================================= */
+
+.invitacion {
+    color: #3a74aa;
+
+    font-family: Georgia, serif;
+
+    font-size: 17px;
+
+    margin-bottom: 27px;
+
+    letter-spacing: 0.2px;
+}
+
+
+/* ==============================
+   BOTÓN ABRIR
+================================= */
+
+.boton {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 110px;
+    height: 49px;
+
+    background: #3a74aa;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    box-shadow:
+        0 7px 15px rgba(0, 0, 0, 0.20);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+
+/* Efecto al pasar el mouse */
+
+.boton:hover {
+    background: #86bcee;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Efecto al hacer clic */
+
+.boton:active {
+    transform: translateY(1px);
+}
+
+
+/* ==============================
+   CELULARES
+================================= */
+
+@media (max-width: 600px) {
+
+    .portada {
+        padding: 18px;
+        min-height: 0px;
+        margin: 15% 0%;
+    }
+
+    .tarjeta {
+        min-height: 360px;
+        padding: 30px 20px;
+        margin: 0px;
+    }
+
+    .corazon {
+        width: 55px;
+        height: 55px;
+
+        font-size: 25px;
+
+        margin-bottom: 28px;
+    }
+
+    .nombres {
+        font-size: 40px;
+        width: 100%;
+    }
+
+    .nombres span {
+        font-size: 20px;
+
+        margin: 7px 0;
+    }
+
+    .invitacion {
+        font-size: 15px;
+    }
+
+    .boton {
+        width: 105px;
+        height: 47px;
+    }
+}
